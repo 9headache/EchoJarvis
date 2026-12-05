@@ -1,0 +1,87 @@
+{
+  "devices": [
+    {
+      "name": "Media",
+      "port": 12340,
+      "on_action": "MEDIA_PLAY_PAUSE",
+      "off_action": "MEDIA_PLAY_PAUSE"
+    },
+    {
+      "name": "Mute",
+      "port": 12341,
+      "on_action": "VOLUME_MUTE",
+      "off_action": "VOLUME_MUTE"
+    },
+    {
+      "name": "Lock PC",
+      "port": 12342,
+      "on_action": "LOCK"
+    },
+    {
+      "name": "Audio 20",
+      "port": 12343,
+      "on_action": "SET_VOLUME",
+      "on_target": 20
+    },
+    {
+      "name": "Audio 30",
+      "port": 12344,
+      "on_action": "SET_VOLUME",
+      "on_target": 30
+    },
+    {
+      "name": "Audio 40",
+      "port": 12345,
+      "on_action": "SET_VOLUME",
+      "on_target": 40
+    },
+    {
+      "name": "Audio 50",
+      "port": 12346,
+      "on_action": "SET_VOLUME",
+      "on_target": 50
+    },
+    {
+      "name": "Audio 60",
+      "port": 12347,
+      "on_action": "SET_VOLUME",
+      "on_target": 60
+    },
+    {
+      "name": "Audio 70",
+      "port": 12348,
+      "on_action": "SET_VOLUME",
+      "on_target": 70
+    },
+    {
+      "name": "Audio 80",
+      "port": 12349,
+      "on_action": "SET_VOLUME",
+      "on_target": 80
+    },
+    {
+      "name": "Audio 90",
+      "port": 12350,
+      "on_action": "SET_VOLUME",
+      "on_target": 90
+    },
+    {
+      "name": "Audio 100",
+      "port": 12351,
+      "on_action": "SET_VOLUME",
+      "on_target": 100
+    },
+    {
+      "name": "Clip",
+      "port": 12352,
+      "on_action": "HOTKEY",
+      "on_target": "alt+q"
+    },
+    {
+      "name": "Shutdown",
+      "port": 12353,
+      "on_action": "SHUTDOWN_TIMED",
+      "off_action": "SHUTDOWN_ABORT"
+    }
+  ]
+}

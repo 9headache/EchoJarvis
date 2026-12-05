@@ -1,0 +1,20 @@
+# Personal config (devices.example.json is the tracked template)
+devices.json
+
+# Logs
+*.log
+*.log.old
+
+# Python
+__pycache__/
+*.pyc
+
+# Local tooling and scratch files
+.claude/
+smoke*.py
+*.tmp
+
+# Keep the template and the generated artwork tracked
+!devices.example.json
+!logo.png
+!echo_jarvis.ico
